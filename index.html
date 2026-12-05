@@ -1,20 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Stage Rummy: Duck Card Game</title>
+<script>
+  (function() {
+    var ua = navigator.userAgent || navigator.vendor || window.opera;
+    var isInApp = /FBAN|FBAV|Instagram|Line|MicroMessenger/i.test(ua);
+    // 如果用户已经在外部 Safari / 系统浏览器中打开，2秒后自动拉起 App Store
+    if (!isInApp) {
+      setTimeout(function() {
+        window.location.href = "https://apps.apple.com/us/app/stage-rummy-duck-card-game/id6717609573";
+      }, 2000);
+    }
+  })();
+</script>
 </head>
-<body style="text-align:center; font-family:-apple-system,sans-serif; padding:25px 20px; background:#f5f7fa; color:#1c1e21;">
-  <div style="background:#fff3cd; border:1px solid #ffeeba; color:#856404; padding:12px; border-radius:10px; font-size:15px; margin-bottom:25px; text-align:left;">
-    👉 <strong>To download on iPhone/iPad:</strong><br>
-    Tap <strong>•••</strong> (top right) and select <strong>"Open in Browser / Safari"</strong>, then tap Download below!
+<body style="text-align:center; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding:45px 20px; background:#f5f7fa; color:#1c1e21; margin:0;">
+
+  <div style="max-width:420px; margin:0 auto; background:#ffffff; padding:32px 24px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.06);">
+    <img src="https://github.io" alt="Stage Rummy: Duck Card Game" width="120" height="120" style="border-radius:24px; box-shadow:0 6px 16px rgba(0,0,0,0.12);">
+    
+    <h2 style="margin:20px 0 8px; font-size:22px; color:#111;">Stage Rummy: Duck Card Game</h2>
+    <p style="color:#666; font-size:15px; margin:0 0 24px;">Free 4-Stage Card Strategy</p>
+
+    <div style="background:#fff8e6; border:1px solid #ffe58f; color:#874d00; padding:18px 16px; border-radius:14px; font-size:16px; line-height:1.6; text-align:left;">
+      <div style="font-weight:bold; font-size:17px; margin-bottom:8px; color:#613400;">📲 How to Download:</div>
+      1. Tap the <strong>•••</strong> icon in the <strong>top-right corner</strong>.<br>
+      2. Select <strong>"Open in Browser"</strong> (or <strong>"Open in Safari"</strong>).<br>
+      3. It will automatically open the App Store!
+    </div>
+
+    <div style="margin-top:24px; font-size:13px; color:#888;">
+      <a href="https://lerryma123.github.io/stagerummy/support.html" style="color:#888; text-decoration:none; margin:0 8px;">Support</a> · 
+      <a href="https://lerryma123.github.io/stagerummy/privacy.html" style="color:#888; text-decoration:none; margin:0 8px;">Privacy Policy</a>
+    </div>
   </div>
-  <img src="https://lerryma123.github.io/icon-stagerummy.jpg" width="130" style="border-radius:26px; box-shadow:0 8px 20px rgba(0,0,0,0.15);">
-  <h2 style="margin:18px 0 8px;">Stage Rummy: Duck Card Game</h2>
-  <p style="color:#666; margin-bottom:25px;">Free 4-Stage Offline Card Strategy</p>
-  <a href="https://apps.apple.com/us/app/stage-rummy-duck-card-game/id6717609573" style="display:inline-block; background:#007AFF; color:#fff; font-size:19px; font-weight:bold; padding:16px 36px; border-radius:14px; text-decoration:none; box-shadow:0 4px 12px rgba(0,122,255,0.3);">
-    Download on App Store
-  </a>
+
 </body>
 </html>
